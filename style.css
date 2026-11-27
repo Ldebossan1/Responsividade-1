@@ -1,0 +1,138 @@
+
+
+.mainContainer {
+    width: 100vw;
+    height: 100vh;
+}
+
+.leftContainer {
+    display: inline-block;
+    width: 60%;
+    position: relative;
+    top: 28.75rem;
+    padding: 0 7.5rem;
+}
+
+.mainTitle {
+    color: rgba(93, 93, 125, 1);
+    font-size: 4.375rem;
+    line-height: 5rem;
+    max-width: 25.625rem;
+    width: 100%;
+}
+
+.mainText {
+    color: rgba(93, 93, 125, 1);
+    font-size: 1.75rem;
+    line-height: 48px;
+    opacity: 0.6;
+    width: 36.375rem;
+    margin: 15px 0;
+}
+
+.mainButton {
+    background-color: rgba(148, 153, 234, 1);
+    color: rgba(255, 255, 255, 1);
+    width: 16.8125rem;
+    height: 3.875rem;
+    border-radius: 1.875rem;
+    border: none;
+    box-shadow: 0px .625rem 1.5rem rgba(0, 10, 24, 0.0979959);
+    font-size: 1.5rem;
+    line-height: 2.25rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.mainButton:hover {
+    opacity: 0.8;
+}
+
+.mainButton:active {
+    opacity: 0.5;
+}
+
+.rightContainer {
+    display: inline-block;
+    background-color: rgba(93, 93, 125, 0.16);
+    height: 100vh;
+    width: 40%;
+    position: absolute;
+}
+
+.navBar {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 24px 0;
+}
+
+.navOption {
+    font-size: 1.75rem;
+    color: rgba(93, 93, 125, 1);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navOption:hover {
+    opacity: 0.4;
+}
+
+.mainImg {
+    position: relative;
+    top: 12.5rem;
+    right: 9.375rem;
+}
+
+@media  (max-width: 768px) {
+    .mainContainer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .leftContainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        width: 100vw;
+        height: 50%;
+        position: static;
+        gap: 20px;
+    }
+
+    .mainTitle {
+        font-size: 42px;
+        line-height: 52px;
+    }
+
+    .mainText {
+        font-size: 20px;
+        line-height: 24px;
+        width: 100%;
+    }
+
+    .rightContainer {
+        position: relative;
+        width: 100vw;
+        height: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navBar {
+        display: none;
+    }
+
+    .mainImg {
+        position: sticky;
+        max-height: 31.25rem;
+        height: 100%;
+        max-width: 28.125rem;
+        width: 100%;
+        padding: 1.5625rem;
+        left: 3.125rem;
+    }
+}
